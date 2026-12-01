@@ -1,0 +1,9 @@
+EST-100908 R3 — matched-angle determinant-truncation audit
+
+This is a small controlled propagation test, not an implementation or reproduction of the SWCS software or a truncated ADAPT-VQE optimization. The stored Cu endpoint was originally obtained by full-space constrained optimization. Fixed labels, order and angles are replayed with and without normalized top-K truncation. Every local retained-weight norm identity and every prefix bound was checked. The local discarded mass is calculated directly for numerical stability. Ties in magnitude are resolved by determinant index. The certificate is general for exact unitary factors followed by normalized orthogonal truncation, whereas the actual calculation uses full vectors for validation.
+
+Reproduction: extract the accompanying EST-100908_Cu_followup_verification_20261127.zip into a folder CU. In a Python environment with NumPy and SciPy, run from the directory containing truncation_audit.py:
+  python truncation_audit.py --repo CU/input_repo_snapshot --endpoints CU/followup_results/tightened_order_endpoints.json --output rerun
+Set OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1 before running if desired. The output directory must not already exist. Input hashes, versions, order and angle vectors are in results/metadata.json. All 726 prefix records are in results/prefixes.csv; endpoint summaries in results/summary.csv. The old calculation archives are required inputs and are retained separately in the revision package.
+
+Literature motivation: Mullinax et al., JCTC 21, 4006–4015 (2025), DOI 10.1021/acs.jctc.5c00150; method details in arXiv:2411.07920v1, Sec. II.2. Vaquero-Sabater et al., JCTC 20, 5133–5144 (2024), DOI 10.1021/acs.jctc.4c00329, Sec. 2.3 (orbital-space expansion). Ralli et al., PRR 5, 013095 (2023), DOI 10.1103/PhysRevResearch.5.013095 (contextual subspace rotation). No erroneous transfer is alleged for any of these works.

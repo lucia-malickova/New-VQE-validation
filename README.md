@@ -59,3 +59,7 @@ The 24-qubit Hamiltonian is retained as a fixed algorithmic FCIDUMP benchmark be
 Canonical 18q FCIDUMP SHA256:
 
     4fe2f74860c4a7b1af7e677f62f4d59a1571c2758ff427ba8627607dcd8c8536
+
+## Electronic Structure revision R3 — additional reproducibility evidence
+
+The material above documents the original submission. The additional revision R3 data, exact archived input snapshots, full Cu optimizer and ordering endpoints, extended OH calculation, Hubbard parity and correlation tests, determinant-truncation replay, and rerun instructions are collected in [`results/revision_ES_R3/README.md`](results/revision_ES_R3/README.md). The original calculations and Hamiltonians have not been replaced. The R3 directory includes a SHA-256 manifest and provenance record. The original paper-level figures and their source data remain available; the exact revised figure files are included in the R3 directory. The R3 evidence does not establish a general optimizer, a global optimum, or a reproduction of SWCS.
