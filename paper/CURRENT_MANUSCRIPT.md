@@ -49,3 +49,7 @@ The Cu prefix plots are diagnostic reconstructions of the final ansatz. Prefix k
 - Exact projector-based diagnostics are benchmark-scale classical oracles, not universal scalable quantum primitives.
 - The generalized spin-preserving pool is used as a positive control, not claimed as a new preferred ADAPT algorithm.
 - Circuit counts are abstract-basis compilation results without a device coupling map.
+
+## Electronic Structure revision R3 — additional reproducibility evidence
+
+The preceding text records the initial submission. The R3 numerical evidence and scope limitations are documented in [`../results/revision_ES_R3/README.md`](../results/revision_ES_R3/README.md). The original 121-factor Cu result remains valid for the original order; explicit reordered controls achieve lower target-constrained errors. No globally optimal order is asserted.

@@ -1,0 +1,32 @@
+{
+  "five_factor_checks": {
+    "Eproj_mEh": {
+      "actual": 1.0550824835812584,
+      "reference": 1.05508,
+      "tolerance": 0.005,
+      "passed": true
+    },
+    "Eparent_mEh": {
+      "actual": 1.932763509285564,
+      "reference": 1.93276,
+      "tolerance": 0.005,
+      "passed": true
+    },
+    "F_parent": {
+      "actual": 0.9992293316919637,
+      "reference": 0.999229332,
+      "tolerance": 5e-06,
+      "passed": true
+    },
+    "Dseq": {
+      "actual": 0.06666099679105511,
+      "reference": 0.066661,
+      "tolerance": 0.0005,
+      "passed": true
+    }
+  },
+  "final_factors": 9,
+  "final_projected_error_mEh": 5.773858749780592e-11,
+  "final_parent_fidelity": 0.999014209983871,
+  "five_factor_reproduced": true
+}

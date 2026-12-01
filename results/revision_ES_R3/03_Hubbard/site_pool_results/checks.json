@@ -1,0 +1,22 @@
+[
+  {
+    "U_over_t": 1,
+    "H_reflection_commutator": 0.0,
+    "gradient_fd_error": 6.639348792969457e-12
+  },
+  {
+    "U_over_t": 2,
+    "H_reflection_commutator": 0.0,
+    "gradient_fd_error": 2.1516517734188056e-11
+  },
+  {
+    "U_over_t": 4,
+    "H_reflection_commutator": 0.0,
+    "gradient_fd_error": 4.05870476116732e-12
+  },
+  {
+    "U_over_t": 8,
+    "H_reflection_commutator": 0.0,
+    "gradient_fd_error": 4.661274144446281e-11
+  }
+]

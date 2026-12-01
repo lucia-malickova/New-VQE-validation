@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the version-specific archival DOI when available and acknowledge the authors."
+title: "Representation Inequivalence in Open-Shell ADAPT-VQE: Projected Optimization versus Full-Space Implementation — reproducibility materials"
+authors:
+  - family-names: "Malíčková"
+    given-names: "Lucia"
+  - family-names: "Klenovský"
+    given-names: "Petr"
+repository-code: "https://github.com/lucia-malickova/New-VQE-validation"
+version: "ES-R3"
+keywords:
+  - ADAPT-VQE
+  - electronic structure
+  - symmetry
+  - representation consistency
+  - reproducibility

@@ -1,0 +1,11 @@
+{
+  "repo": "lucia-malickova/New-VQE-validation",
+  "commit": "b479d1b7f66d6ce2e6c1a345a24bf40b6e2c7af6",
+  "files": [
+    {"path":"src/spin_fci.py","git_blob_sha1":"742b709f2fc76c613527ae02c57d6b2f5b14478e"},
+    {"path":"src/revision_v9/fixed_parent_fullspace_reopt_v9.py","git_blob_sha1":"5b7a1082881bb859ce546ddbc5e70319f2cd1797"},
+    {"path":"data/18q/active.FCIDUMP","git_blob_sha1":"1bdd1db2e54e9a4e2d37c176c25826251b7362ff","sha256":"4fe2f74860c4a7b1af7e677f62f4d59a1571c2758ff427ba8627607dcd8c8536"},
+    {"path":"results/revision_v6/cu/canonical_projected_121_checkpoint_compact.json","git_blob_sha1":"5b65b14b3840e9892047436c2a2c0a902be5f683"},
+    {"path":"benchmarks/oh/OH_STO3G_CAS7e5o.FCIDUMP","git_blob_sha1":"928dc873d723a6c0a75cca676681095e7614a484"}
+  ]
+}

@@ -93,3 +93,7 @@ This writes:
 - Selective-Qiskit result: paper/source_data_selective_suzuki_qiskit_v12.csv.
 
 The exact-projector machinery is a small-system classical validation oracle, not a proposed scalable circuit primitive.
+
+## Electronic Structure revision R3 — additional reproducibility evidence
+
+For the additional R3 benchmarks, use [`results/revision_ES_R3/README.md`](results/revision_ES_R3/README.md) and its `reproduce.py` driver. The independent R3 reruns require only NumPy 2.3.5 and SciPy 1.17.0, unlike the original circuit calculations. The original commands above are retained for the original study.

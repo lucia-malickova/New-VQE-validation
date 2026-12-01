@@ -1,0 +1,46 @@
+{
+  "repo": "lucia-malickova/New-VQE-validation",
+  "commit": "b479d1b7f66d6ce2e6c1a345a24bf40b6e2c7af6",
+  "files": [
+    {
+      "path": "src/spin_fci.py",
+      "size": 10379,
+      "git_blob_sha1": "742b709f2fc76c613527ae02c57d6b2f5b14478e",
+      "sha256": "d1ce6ecfd9cec825925841846fc7cfa64abe1b59cc380881c72e98a49342f05d",
+      "expected_git_blob_sha1": "742b709f2fc76c613527ae02c57d6b2f5b14478e",
+      "verified": true
+    },
+    {
+      "path": "src/revision_v9/fixed_parent_fullspace_reopt_v9.py",
+      "size": 5960,
+      "git_blob_sha1": "5b7a1082881bb859ce546ddbc5e70319f2cd1797",
+      "sha256": "ed1e3c8c1b854c2d2620cdef23f6d4054a7721e680d1fd8a8ad10214f02918fa",
+      "expected_git_blob_sha1": "5b7a1082881bb859ce546ddbc5e70319f2cd1797",
+      "verified": true
+    },
+    {
+      "path": "data/18q/active.FCIDUMP",
+      "size": 45013,
+      "git_blob_sha1": "1bdd1db2e54e9a4e2d37c176c25826251b7362ff",
+      "sha256": "4fe2f74860c4a7b1af7e677f62f4d59a1571c2758ff427ba8627607dcd8c8536",
+      "expected_git_blob_sha1": "1bdd1db2e54e9a4e2d37c176c25826251b7362ff",
+      "verified": true
+    },
+    {
+      "path": "results/revision_v6/cu/canonical_projected_121_checkpoint_compact.json",
+      "size": 4302,
+      "git_blob_sha1": "5b65b14b3840e9892047436c2a2c0a902be5f683",
+      "sha256": "57eda77bb097dbf14c93f955d2b46c5ea132e816d62f3beca5d89cdc096ad2f5",
+      "expected_git_blob_sha1": "5b65b14b3840e9892047436c2a2c0a902be5f683",
+      "verified": true
+    },
+    {
+      "path": "benchmarks/oh/OH_STO3G_CAS7e5o.FCIDUMP",
+      "size": 2384,
+      "git_blob_sha1": "928dc873d723a6c0a75cca676681095e7614a484",
+      "sha256": "bc9c14bce3d63cda90273cd4c2e3a0ad8138a0be809c635fcb182f7117e5f1e1",
+      "expected_git_blob_sha1": "928dc873d723a6c0a75cca676681095e7614a484",
+      "verified": true
+    }
+  ]
+}
